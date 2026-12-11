@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Quiz</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="app-bar">
+        <div class="brand-box">
+            <span class="brand-badge">JS</span>
+            <span class="fw-bold">Quiz Studio</span>
+        </div>
+        <div class="header-right">
+            <span class="nav-pill">15 MCQs</span>
+            <button class="swatch" title="Theme" aria-label="Theme"></button>
+        </div>
+    </header>
+
+    <div class="container quiz-wrap">
+        <h1 class="quiz-title text-center">JavaScript Quiz</h1>
+        <div id="startBox" class="card quiz-card p-4 text-center">
+            <button class="btn btn-success w-100" onclick="startQuiz()">Start Quiz</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
